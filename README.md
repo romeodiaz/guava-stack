@@ -18,7 +18,7 @@ You'll need a Claude <img src="assets/claude.svg" width="20" alt="Claude logo"> 
 **AI assistants:** follow [skills/guava-stack/SKILL.md](skills/guava-stack/SKILL.md).
 
 ## What it does
-Notion's guide does the setup: it connects Notion, makes your private Agent Operating Guide (where your things live, your preferences and a version history), gives every app the same custom instructions, offers a daily memory and setup check, brings in the memories, documents and skills you already have, and ends by offering the Notion app.
+Notion's guide does the setup: it connects Notion, makes your private Agent Operating Guide (where your things live, your preferences and a version history), gives every app the same custom instructions, offers a daily memory and setup check, brings in the memories, documents and skills you already have, and ends with a test to try in a new chat and an offer of the Notion app.
 
 guava-stack adds what Notion's guide leaves to each app: connecting Claude Code and Codex to Notion, saving the same custom instructions where they read them, and adding your other apps, so all four read the same Notion.
 
@@ -31,7 +31,7 @@ Here's what you end up with in your Notion. Notion's guide makes the first two, 
 </tr>
 <tr>
 <td align="center"><span style="font-size:64px">💭</span><br><strong>Memories</strong></td>
-<td>What your assistants learn about you, shared across every app: a short About page and one page for each topic. It starts with the memories your apps can already see, and you can read and edit all of it.</td>
+<td>What your assistants learn about you, shared across every app: a short About page and one page for each topic. It adds to each app's own memory instead of replacing it, starts with the memories your apps can already see, and you can read and edit all of it.</td>
 </tr>
 </table>
 

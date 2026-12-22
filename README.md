@@ -2,7 +2,7 @@
 
 # guava-stack
 
-Notion as the shared memory and workspace for Claude and ChatGPT, in their desktop apps and in Claude Code and Codex. Built on Notion's official setup guide for agents, [Set up Notion for your agent](https://developers.notion.com/prompts/setup).
+Notion as the shared memory and workspace for Claude and ChatGPT, in their desktop apps, in Claude Code and Codex, and in [Paseo](https://paseo.sh), which runs both on your computer. Built on Notion's official setup guide for agents, [Set up Notion for your agent](https://developers.notion.com/prompts/setup).
 
 ## Start here
 Tell your agent this, in the Claude or ChatGPT desktop app, or in Claude Code or Codex:
@@ -53,7 +53,7 @@ Here's what you end up with in your Notion. Notion's guide makes the first two, 
 <table>
 <tr>
 <td align="center" width="200"><img src="assets/skills.png" width="120" alt="Pixel-art stack of books"><br><strong>Skills</strong></td>
-<td>Notion's Skills library, in your guava-hub, so every app can use the same skills. Drop any starter skill you don't want. Its Routines view records the scheduled tasks in your Claude and ChatGPT apps next to the skill each one runs: when it runs, where, what you approved ahead of time and when it last ran. Say "check my routines" anytime.</td>
+<td>Notion's Skills library, in your guava-hub, so every app can use the same skills. Drop any starter skill you don't want. Its Routines view records your scheduled tasks next to the skill each one runs: when it runs, where, what you approved ahead of time and when it last ran. With Paseo they all run in one place; without it, in your Claude and ChatGPT apps. Say "check my routines" anytime.</td>
 </tr>
 <tr>
 <td align="center"><a href="skills/workflow-review/SKILL.md"><img src="assets/workflow-review.png" width="80" alt="Pixel-art document with a flowchart under a magnifying glass"></a><br><strong>1. workflow-review</strong></td>
@@ -77,7 +77,7 @@ Here's what you end up with in your Notion. Notion's guide makes the first two, 
 </tr>
 <tr>
 <td align="center"><a href="skills/guava-router/SKILL.md"><img src="assets/model-router.png" width="80" alt="Pixel-art router"></a><br><strong>6. guava-router</strong></td>
-<td>In Claude Code or Codex, work is split like a kitchen:<br><img src="assets/head-chef.png" width="50" alt="Pixel-art head chef"> the <strong>head-chef</strong> (Claude Opus 5.5) plans, writes and reviews<br><img src="assets/line-cook.png" width="50" alt="Pixel-art line cook"> the <strong>line-cook</strong> (GPT-6.1 Sol) does the bulk work and coding</td>
+<td>In Claude Code, Codex or Antigravity, work is split like a kitchen:<br><img src="assets/head-chef.png" width="50" alt="Pixel-art head chef"> the <strong>head-chef</strong> (Claude Opus 5.5) plans, writes and reviews<br><img src="assets/line-cook.png" width="50" alt="Pixel-art line cook"> the <strong>line-cook</strong> (GPT-6.1 Sol) does the bulk work and coding</td>
 </tr>
 <tr>
 <td align="center"><a href="skills/oracle-research/SKILL.md"><img src="assets/oracle-research.png" width="80" alt="Pixel-art hooded, white-bearded sage holding a coral crystal ball"></a><br><strong>7. oracle-research</strong></td>
@@ -87,9 +87,17 @@ Here's what you end up with in your Notion. Notion's guide makes the first two, 
 
 **Just want oracle-council or oracle-research?** Tell any AI agent that can run commands on your computer: `Set up oracle-council from github.com/romeodiaz/guava-stack (skills/oracle-council)`, or the same with oracle-research. One OpenRouter key covers both, with no subscriptions needed. In a chat app with no terminal, it runs as a council by hand: you paste one briefing into two other companies' AI apps.
 
+## With Paseo (optional)
+[Paseo](https://paseo.sh) is a free, open-source app that runs your own Claude Code and Codex on your computer, and you can follow the work from your phone. Your Notion connection, rules and skills carry over, with nothing to set up again. With it, guava-stack:
+- **Runs every routine in Paseo**, so there's one place to check. They run while Paseo is running and your computer is awake.
+- **Can add a front-door bot**, using the third-party [paseo-bots](https://github.com/oliexe/paseo-bots) plugin: send it any request, and it hands the work to an agent in the right project, on the model your router picks.
+
+Say **"set up Paseo with guava-stack"**. It asks before it installs or schedules anything.
+
 ## What it changes
 - **In Notion:** what Notion's guide makes, plus the guava-hub pages, a Notion database only for a kind of work that has no home yet, the Routines columns and view in the Skills library, the skills you pick, and a few preference lines and a guava-stack settings section in your Agent Operating Guide, all named in the plan you say yes to.
 - **On your computer:** the custom instructions at the end of `~/.claude/CLAUDE.md` and Codex's global `AGENTS.md` (in `~/.codex`), a Notion connection in Claude Code or Codex if there isn't one yet, and with oracle-council or oracle-research, the OpenRouter key their browser sign-in makes, in `~/.config/guava-stack/openrouter-key`.
+- **In Paseo, if you use it:** your scheduled tasks and, if you want one, a front-door bot.
 - **In the desktop apps:** the custom instructions you paste into Claude's or ChatGPT's settings.
 
 ## Update and uninstall

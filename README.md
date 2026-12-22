@@ -77,7 +77,7 @@ Here's what you end up with in your Notion. Notion's guide makes the first two, 
 </tr>
 <tr>
 <td align="center"><a href="skills/guava-router/SKILL.md"><img src="assets/model-router.png" width="80" alt="Pixel-art router"></a><br><strong>6. guava-router</strong></td>
-<td>In Claude Code or Codex, work is split like a kitchen:<br><img src="assets/head-chef.png" width="50" alt="Pixel-art head chef"> the <strong>head-chef</strong> (Claude Opus 5.5) plans, writes and reviews<br><img src="assets/line-cook.png" width="50" alt="Pixel-art line cook"> the <strong>line-cook</strong> (GPT-6.1 Sol) does the bulk work and coding</td>
+<td>In Claude Code, Codex or Antigravity, work is split like a kitchen:<br><img src="assets/head-chef.png" width="50" alt="Pixel-art head chef"> the <strong>head-chef</strong> (Claude Opus 5.5) plans, writes and reviews<br><img src="assets/line-cook.png" width="50" alt="Pixel-art line cook"> the <strong>line-cook</strong> (GPT-6.1 Sol) does the bulk work and coding</td>
 </tr>
 <tr>
 <td align="center"><a href="skills/oracle-research/SKILL.md"><img src="assets/oracle-research.png" width="80" alt="Pixel-art hooded, white-bearded sage holding a coral crystal ball"></a><br><strong>7. oracle-research</strong></td>

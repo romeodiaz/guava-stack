@@ -35,7 +35,7 @@ Routing runs only in Claude Code, Codex or Antigravity on the owner's computer, 
 - When a skill says how it runs, follow the skill and route only the work it leaves open.
 
 ## Set it up
-1. Check, without asking, that `claude` and `codex` are installed and signed in on the owner's plans. Point to the install steps at https://code.claude.com/docs or https://developers.openai.com/codex for a missing one.
+1. Check, without asking, that `claude` and `codex` are installed and signed in on the owner's plans, and `agy` (Antigravity) only if the owner wants a Gemini model. Point to the install steps at https://code.claude.com/docs or https://developers.openai.com/codex for a missing one.
 2. Pick the slots:
    - Claude and ChatGPT plans: Claude Opus 5.5 (`claude-opus-5-5`) via Claude Code, and GPT-6.1 Sol (`gpt-6.1-sol`) via Codex, both at High.
    - Claude only: Claude Sonnet 5.5 (`claude-sonnet-5-5`) via Claude Code as line-cook.

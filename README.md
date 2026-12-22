@@ -89,7 +89,7 @@ Here's what you end up with in your Notion. Notion's guide makes the first two, 
 
 ## With Paseo (optional)
 [Paseo](https://paseo.sh) is a free, open-source app that runs your own Claude Code and Codex on your computer, and you can follow the work from your phone. Your Notion connection, rules and skills carry over, with nothing to set up again. With it, guava-stack:
-- **Runs every routine in Paseo**, so there's one scheduler to check. They run while Paseo is running and your computer is awake.
+- **Runs every routine in Paseo**, so there's one place to check. They run while Paseo is running and your computer is awake.
 - **Can add a front-door bot**, using the third-party [paseo-bots](https://github.com/oliexe/paseo-bots) plugin: send it any request, and it hands the work to an agent in the right project, on the model your router picks.
 
 Say **"set up Paseo with guava-stack"**. It asks before it installs or schedules anything.
